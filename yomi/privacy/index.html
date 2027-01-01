@@ -16,16 +16,17 @@
 <p>開いたWebページの履歴は端末の中だけに残り、いつでも消せます。</p>
 <p>ここに挙げた情報を開発者が見ることはできません。</p>
 <h2>ほかのサービスに送る情報</h2>
+<p><strong>端末の中で動く声：</strong>読み上げる文章は、端末の外へ送られません。</p>
 <p>次の情報は、お使いの端末から各サービスへ直接送られます。その扱いには、各サービスのプライバシーポリシーが適用されます。</p>
 <ul>
-<li><strong>音声サービスの声で聴くとき：</strong>読み上げる文章を、ご自身の API キーとともにそのサービスへ送ります。送るのは、ご自身でつないだ場合だけです。Aivis の場合は、読みの辞書でアクセントを付けた言葉とその読みも、Aivis のユーザー辞書に送ります。Apple の声、Yomi に入っている声、Yomi Pro の声では、文章は端末の外へ送られません。</li>
+<li><strong>外部の音声サービスの声：</strong>ご自身でつないだ場合だけ、読み上げる文章と API キーを、そのサービスへ直接送ります。サービスによっては、読みの辞書でアクセントを付けた言葉とその読みも送ります。</li>
 <li><strong>「見つける」で探すとき：</strong>入力した言葉と選んだ条件を、小説家になろう、Wikipedia、ウィキソースに送ります。Webのアドレスを入力したときは送りません。</li>
 <li><strong>「見つける」、作品、Webページを開くとき：</strong>ブラウザと同じように、小説家になろう、Wikipedia、青空文庫など、それぞれのサイトにつながります。お気に入りの連載については、新しい話があるかどうかをそのサイトに問い合わせます。</li>
 </ul>
 <p>音声サービスの一覧と声の一覧は、goodmoon のサーバーから受け取ります。このとき、あなたの情報は送りません。</p>
 <h2>データの削除</h2>
 <p>本をライブラリで削除すると、iCloud とほかの端末からも消えます。iCloud に残ったデータは端末の iCloud の設定から消せます。</p>
-<p>設定で音声サービスを外すと、そのサービスの API キーが消え、文章も送られなくなります。すでに送った文章と、Aivis のユーザー辞書は、各サービスで削除してください。</p>
+<p>設定で音声サービスを外すと、そのサービスの API キーが消え、文章も送られなくなります。すでに送った文章と、サービスに登録された読みは、各サービスで削除してください。</p>
 <h2>お問い合わせ</h2>
 <p>ご質問は <a href="mailto:dev@goodmoon.io">dev@goodmoon.io</a> までお送りください。このポリシーを変えるときは、このページを更新します。</p>
 <hr>
@@ -36,15 +37,16 @@
 <h2>Where your data is stored</h2>
 <p>Your books, bookmarks, place in each book, reading dictionary and favorite web pages are stored on your device. If iCloud is on, they are also stored in your own iCloud and sync with your other devices. The API keys of voice services are kept in the Keychain and, if iCloud Keychain is on, sync to your other devices. The history of web pages stays on your device, and you can clear it at any time. The developer cannot see any of this.</p>
 <h2>What is sent to other services</h2>
+<p><strong>Voices that run on your device:</strong> the text being read does not leave your device.</p>
 <p>The following goes from your device directly to the service. That service’s privacy policy applies to it.</p>
 <ul>
-<li><strong>Listening with a voice service:</strong> the text being read is sent to that service with your own API key, only if you have connected it. Aivis also gets the words you gave an accent in your reading dictionary, with their readings. With Apple voices, the voices that come with Yomi and the voices of Yomi Pro, the text does not leave your device.</li>
+<li><strong>Voices of external voice services:</strong> only if you have connected a service yourself, the text being read and your API key are sent directly to it. Some services also get the words you gave an accent in your reading dictionary, with their readings.</li>
 <li><strong>Searching in Discover:</strong> the words you type and the filters you choose are sent to 小説家になろう (Shosetsuka ni Naro), Wikipedia and Wikisource. Web addresses are not sent.</li>
 <li><strong>Opening Discover, works and web pages:</strong> your device connects to each site, such as 小説家になろう, Wikipedia and Aozora Bunko, as in a browser. Yomi also asks the site of a favorite series whether it has new episodes.</li>
 </ul>
 <p>Yomi gets its lists of voice services and voices from goodmoon’s server. Nothing about you is sent.</p>
 <h2>Deleting your data</h2>
-<p>When you delete a book in the library, it is also removed from iCloud and your other devices. When you disconnect a voice service in Settings, its API key is removed and no more text is sent to it. You can delete what is left in iCloud in your device’s iCloud settings. To delete text sent to a voice service, or your Aivis user dictionary, use that service.</p>
+<p>When you delete a book in the library, it is also removed from iCloud and your other devices. When you disconnect a voice service in Settings, its API key is removed and no more text is sent to it. You can delete what is left in iCloud in your device’s iCloud settings. To delete text already sent, or readings registered with a service, use that service.</p>
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:dev@goodmoon.io">dev@goodmoon.io</a>. If this policy changes, this page will be updated.</p>
 </div>
